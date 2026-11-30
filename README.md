@@ -1,9 +1,8 @@
 # Tiny tools
 
-A collection of useful, simple, single purpose apps and tools for everyday problems and tasks. With a focus on macOS.
+A curated list of useful, simple, single-purpose apps and tools for everyday problems and tasks, with a focus on macOS.
 
-If you have any questions or suggestions please open an issue.\
-URLs are checked with [Markup Link Checker](https://github.com/becheran/mlc) on every update to avoid broken links and dead projects.
+Every update is run through [Markup Link Checker](https://github.com/becheran/mlc) to avoid broken links.
 
 ## Table of contents
 
@@ -27,6 +26,7 @@ URLs are checked with [Markup Link Checker](https://github.com/becheran/mlc) on 
 - [Text](#text)
 - [Travel and maps](#travel)
 - [Utilities](#utilities)
+  - [Input and pointing](#input-and-pointing)
 - [Video](#video)
 
 ## Apps management
@@ -286,6 +286,8 @@ May not be tiny in size but still cool.
 
 - [Auxio](https://github.com/OxygenCobalt/Auxio) - a fast, open source, local music player for Android.
 
+- [Foldplay](https://play.google.com/store/apps/details?id=net.pnhdroid.foldplay) - a folder-based Android music player.
+
 - [Meta](https://www.nightbirdsevolve.com/meta/) - a professional music tag editor helping you manage your digital music collection.
 
 - [Music Decoy](https://lowtechguys.com/musicdecoy/) - stop launching the macOS Music app whenever you press `Play` key.
@@ -521,8 +523,6 @@ May not be tiny in size but still cool.
 
 - [Bunch](https://bunchapp.co/) - a macOS automation tool working with plain text.
 
-- [Cursorcerer](https://doomlaser.com/cursorcerer-hide-your-cursor-at-will/) - hide the Mac's cursor with a global hotkey or automatically after being idle.
-
 - [Days](https://apps.apple.com/app/id6744068216) - tracks the number of days since an event or counts down the days remaining until a future event.
 
 - [Doll](https://github.com/xiaogdgenuine/Doll) - monitor app badges from menu bar.
@@ -543,19 +543,11 @@ May not be tiny in size but still cool.
 
 - [KeyClu](https://github.com/Anze/KeyCluCask) - press `⌘` twice and hold to see the list of any app's shortcuts.
 
-- [Klack](https://tryklack.com/) - this app adds mechanical keyboard sounds to every keystroke.
-
-- [Leader Key](https://github.com/mikker/LeaderKey) - create key combos to open apps and run commands.
-
-- [LinearMouse](https://linearmouse.app/) - customize mouse and trackpad behaviour. Use different settings for each pointing device.
-
 - [Maccy](https://maccy.app/) - a lightweight clipboard manager.
 
 - [MediaMate](https://wouter01.github.io/MediaMate/) - alternative visuals for Volume, Brightness and Now Playing.
 
 - [MenuBarUSB](https://github.com/rafaelSwi/MenuBarUSB) - shows USB connections in the menu bar.
-
-- [Mos](https://mos.caldis.me/) - a lightweight tool used to smooth scrolling which also separates the touchpad and the mouse scrolls independently.
 
 - [Muzzle](https://muzzleapp.com/) - a simple app to silence embarrassing notifications while screensharing.
 
@@ -568,13 +560,25 @@ May not be tiny in size but still cool.
 
 - [RustDesk](https://rustdesk.com/) - secure, fast and simple remote desktop software. Doesn't require configuration and works on any platform.
 
-- [SaneSideButtons](https://github.com/thealpa/SaneSideButtons) - simulate 3-finger swipes to navigate between pages using side buttons on third-party mice.
-
-- [Scroll Reverser](https://pilotmoon.com/scrollreverser/) - reverses the direction of scrolling in macOS, with independent settings for trackpads and mice.
-
 - [Shortcut Bar](https://fiplab.com/apps/shortcut-bar-for-mac) - a handy app that connects you to the files, folders, apps, web bookmarks, text snippets and color swatches that you need lightning fast access to.
 
 - [stts](https://github.com/inket/stts) - a simple app for monitoring the status of cloud services. stts can also send notifications when a service goes down or gets restored.
+
+#### Input and pointing
+
+- [Cursorcerer](https://doomlaser.com/cursorcerer-hide-your-cursor-at-will/) - hide the Mac's cursor with a global hotkey or automatically after being idle.
+
+- [Klack](https://tryklack.com/) - this app adds mechanical keyboard sounds to every keystroke.
+
+- [Leader Key](https://github.com/mikker/LeaderKey) - create key combos to open apps and run commands.
+
+- [LinearMouse](https://linearmouse.app/) - customize mouse and trackpad behaviour. Use different settings for each pointing device.
+
+- [Mos](https://mos.caldis.me/) - a lightweight tool used to smooth scrolling which also separates the touchpad and the mouse scrolls independently.
+
+- [SaneSideButtons](https://github.com/thealpa/SaneSideButtons) - simulate 3-finger swipes to navigate between pages using side buttons on third-party mice.
+
+- [Scroll Reverser](https://pilotmoon.com/scrollreverser/) - reverses the direction of scrolling in macOS, with independent settings for trackpads and mice.
 
 [`Table of contents`](#table-of-contents)
 
