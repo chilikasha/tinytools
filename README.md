@@ -341,6 +341,7 @@ May not be tiny in size but still cool.
   >  [Caldy](https://alventir.com/caldy/) - a dynamic calculator for iOS. You can link values, add labels, drag the results and keep calculations in separate documents.
 
 - [Taskpaper](https://www.taskpaper.com/) - a plain text to-do list with outlining power.
+- [Taskstick](https://taskstick.com/) - a native macOS todo app that turns the `- [ ]` checkbox lines in your Markdown notes into a todo list and writes each tick back to the file.
 
 - [Voiceliner](https://a9.io/voiceliner/) - a fast way to capture and store voice notes in a nesting structure.
 
