@@ -307,7 +307,7 @@ May not be tiny in size but still cool.
 
 - [Network Utility](https://www.devontechnologies.com/blog/20240711-network-utility-10) - a clean user interface of various shell commands for retrieving information about your network adapter.
 
-- [Passepartout](https://passepartoutvpn.app/) - a networking and privacy tool that supports OpenVPN and WireGuard protocols, along with presets for popular VPN providers.
+- [Passepartout](https://partout.io/passepartout/) - a networking and privacy tool that supports OpenVPN and WireGuard protocols, along with presets for popular VPN providers.
 
 - [Sniffnet](https://github.com/GyulyVGC/sniffnet) - a network analyser (packet sniffer) developed with the aim to let people have a glance into their network in a simple and clear way. Features: filtering, overall traffic statistics, real-time charts, custom notifications and more.
 
@@ -341,6 +341,8 @@ May not be tiny in size but still cool.
   >  [Caldy](https://alventir.com/caldy/) - a dynamic calculator for iOS. You can link values, add labels, drag the results and keep calculations in separate documents.
 
 - [Taskpaper](https://www.taskpaper.com/) - a plain text to-do list with outlining power.
+
+- Tinycast](https://tinycast.dev/) - a native Spotlight/Raycast-style launcher for macOS.
 
 - [Voiceliner](https://a9.io/voiceliner/) - a fast way to capture and store voice notes in a nesting structure.
 
@@ -510,6 +512,8 @@ May not be tiny in size but still cool.
 
 ## Travel
 
+- [Arrow](https://play.google.com/store/apps/details?id=com.shpak.arrow) - a stripped-down Android navigator: no map, just an arrow pointing to a saved place or set of coordinates, with the distance to it.
+
 - [CoMaps](https://www.comaps.app/) - detailed offline maps for travelers, hikers, and cyclists.
   > Alternative: [Guru Maps](https://gurumaps.app/), which is also available on macOS.
 
@@ -533,7 +537,7 @@ May not be tiny in size but still cool.
 
 - [GrandPerspective](https://grandperspectiv.sourceforge.net/) - this small utility graphically shows the disk usage within a file system.
 
-- [Hidden Bar](https://github.com/dwarvesf/hidden) - hides menu bar items.
+- [Hidden Bar](https://github.com/consolelabs/hidden) - hides menu bar items.
 
 - [HiDock](https://hidock.app/) - set custom `Dock` settings for different display configurations.
 
@@ -544,8 +548,6 @@ May not be tiny in size but still cool.
 - [KeyClu](https://github.com/Anze/KeyCluCask) - press `⌘` twice and hold to see the list of any app's shortcuts.
 
 - [Maccy](https://maccy.app/) - a lightweight clipboard manager.
-
-- [MediaMate](https://wouter01.github.io/MediaMate/) - alternative visuals for Volume, Brightness and Now Playing.
 
 - [MenuBarUSB](https://github.com/rafaelSwi/MenuBarUSB) - shows USB connections in the menu bar.
 
@@ -563,6 +565,8 @@ May not be tiny in size but still cool.
 - [Shortcut Bar](https://fiplab.com/apps/shortcut-bar-for-mac) - a handy app that connects you to the files, folders, apps, web bookmarks, text snippets and color swatches that you need lightning fast access to.
 
 - [stts](https://github.com/inket/stts) - a simple app for monitoring the status of cloud services. stts can also send notifications when a service goes down or gets restored.
+
+- [WhatCable](https://www.whatcable.uk/) - a menu bar app that detects the actual technical specifications and performance limits of your connected `USB-C` cables.
 
 #### Input and pointing
 
